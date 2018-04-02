@@ -10,6 +10,24 @@ https://www.raspberrypi.org/documentation/installation/installing-images/
 
 Add an ssh file to the Raspbian boot image at the SD card. Step 3 in this tutorial: https://hackernoon.com/raspberry-pi-headless-install-462ccabd75d0
 
+### Connect to a WiFi network
+
+List the available WiFi networks
+```bash
+sudo iwlist wlan0 scan
+```
+Edit the WiFi configuration file
+```bash
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+```
+Set the SSID and WPA-PSK password
+```
+network={
+    ssid="YOUR_WIFI_NETWORK"
+    psk="WIFI_NETWORK_PASSWORD"
+}
+```
+
 Login to the Raspberry PI via SSH using your Linux/MAC SSH client or PUTTY on Windows. If you don't have access to the router to lookup the IP address, use the Advanced IP Scanner application to find your Raspberry PI device http://www.advanced-ip-scanner.com.  
 
 The default user name: pi, password: raspberry. Once you logged in via SSH:
