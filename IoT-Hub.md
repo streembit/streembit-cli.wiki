@@ -1,0 +1,1 @@
+# Configure the CLI as an IoT the hub
