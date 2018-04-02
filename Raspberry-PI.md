@@ -28,6 +28,8 @@ network={
 }
 ```
 
+### Login via SSH and configure the device
+
 Login to the Raspberry PI via SSH using your Linux/MAC SSH client or PUTTY on Windows. If you don't have access to the router to lookup the IP address, use the Advanced IP Scanner application to find your Raspberry PI device http://www.advanced-ip-scanner.com.  
 
 The default user name: pi, password: raspberry. Once you logged in via SSH:
