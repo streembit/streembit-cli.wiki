@@ -33,7 +33,7 @@ network={
 ifconfig wlan0
 ```
 
-If the output looks something like this (with an inet addr) If you are connected the "inet addr" should be a 192.168.xxx.xxx IP address
+If you are connected the "inet addr" should be a 192.168.xxx.xxx IP address
 
 ```
 wlan0   Link encap:Ethernet HWaddr 74:da:38:2b:1c:3d
