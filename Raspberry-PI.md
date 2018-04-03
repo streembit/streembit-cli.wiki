@@ -21,12 +21,31 @@ Edit the WiFi configuration file
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 Set the SSID and WPA-PSK password
+
 ```
 network={
     ssid="YOUR_WIFI_NETWORK"
     psk="WIFI_NETWORK_PASSWORD"
 }
 ```
+
+```bash
+ifconfig wlan0
+```
+
+If the output looks something like this (with an inet addr) If you are connected the "inet addr" should be a 192.168.xxx.xxx IP address
+
+```
+wlan0   Link encap:Ethernet HWaddr 74:da:38:2b:1c:3d
+        inet addr:192.168.1.216 Bcast:192.168.1.255 Mask:255.255.255.0
+        inet6 addr: fe80::8727:5526:a190:b339/64 Scope:Link
+        UP BROADCAST RUNNING MULTICAST MTU:1500 Metric:1
+        RX packets:6917 errors:0 dropped:229 overruns:0 frame:0
+        TX packets:2931 errors:0 dropped:1 overruns:0 carrier:0
+        collisions:0 txqueuelen:1000
+        RX bytes:10001000 (9.5 MiB) TX bytes:295067 (288.1 KiB)
+```
+
 
 ### Login via SSH and configure the device
 
