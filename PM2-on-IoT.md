@@ -20,13 +20,13 @@ sudo env PATH=$PATH:/home/YOUR_USER_NAME/PATH_TO_CLI/streembit-cli/node_modules/
 ```
 next, execute
 ```bash
-/home/uiot/streembit-cli/node_modules/pm2/bin pm2 save
+/home/YOUR_USER_NAME/streembit-cli/node_modules/pm2/bin pm2 save
 ```
-
-replace YOUR_USER_NAME with a username of your choice and check for the correctness of the path
 
 Now, it is time to reboot OS and check if the app was autostarted by PM2 daemon
 you can do it with
 ```bash
-/home/uiot/streembit-cli/node_modules/pm2/bin pm2 list
+/home/YOUR_USER_NAME/streembit-cli/node_modules/pm2/bin pm2 list
 ```
+
+replace YOUR_USER_NAME with a username of your choice and check for the correctness of the path
