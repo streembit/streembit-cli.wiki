@@ -29,4 +29,4 @@ you can do it with
 /home/YOUR_USER_NAME/streembit-cli/node_modules/pm2/bin pm2 list
 ```
 
-replace YOUR_USER_NAME with a username of your choice and check for the correctness of the path
+replace YOUR_USER_NAME with a a corresponding account name on OS and make sure paths are correct
