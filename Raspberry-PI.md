@@ -32,7 +32,24 @@ ttyS0 should be listed in dev directory.
 
 ## Install the latest Nodejs from source
 
-To take advantage of the latest Node.js framework we suggest you install Node.js from source.
+To take advantage of the latest Node.js framework we suggest you install Node.js with either of listed options.
+
+---
+#### Option 1
+
+Install Node.js with APT package manager
+
+```bash
+curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
+```
+
+```bash
+sudo apt-get install -y nodejs
+```
+
+#### Option 2
+
+Install Node.js from source.
 
 ```bash
 sudo apt-get update
@@ -66,11 +83,22 @@ sudo ./configure
 ```bash
 sudo make install
 ```
+----
+
+when the system completes the downloading and installation procedures, make sure you have nodejs installed
 
 ```bash
 node -v
 ```
-The version should be 9.10.0
+The version should be at minimum 9.10.0
+
+One another optional step here is to update npm to the latest version. You can do it with
+
+```bash
+sudo npm install -g npm
+```
+
+## Install PM2 process manager
 
 ```bash
 sudo npm install -g pm2 
@@ -83,6 +111,24 @@ Install git.
 ```bash
 sudo apt-get install git
 ```
+
+Move to a folder where you want to install Streembit app
+
+and next
+
+```bash
+git clone https://github.com/streembit/streembit-cli
+```
+
+this will create a new folder streembit-cli
+
+move there
+
+```bash
+cd streembit-cli
+```
+
+and then refer to streembit-cli README.md to complete the app installation procedure
 
 ## Connect to a WiFi network
 
