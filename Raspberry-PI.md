@@ -84,7 +84,7 @@ Install git.
 sudo apt-get install git
 ```
 
-### Connect to a WiFi network
+## Connect to a WiFi network
 
 List the available WiFi networks
 ```bash
