@@ -10,43 +10,6 @@ https://www.raspberrypi.org/documentation/installation/installing-images/
 
 Add an ssh file to the Raspbian boot image at the SD card. Step 3 in this tutorial: https://hackernoon.com/raspberry-pi-headless-install-462ccabd75d0
 
-### Connect to a WiFi network
-
-List the available WiFi networks
-```bash
-sudo iwlist wlan0 scan
-```
-Edit the WiFi configuration file
-```bash
-sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
-```
-Set the SSID and WPA-PSK password
-
-```
-network={
-    ssid="YOUR_WIFI_NETWORK"
-    psk="WIFI_NETWORK_PASSWORD"
-}
-```
-
-```bash
-ifconfig wlan0
-```
-
-If you are connected the "inet addr" should be a 192.168.xxx.xxx IP address
-
-```
-wlan0   Link encap:Ethernet HWaddr 74:da:38:2b:1c:3d
-        inet addr:192.168.1.216 Bcast:192.168.1.255 Mask:255.255.255.0
-        inet6 addr: fe80::8727:5526:a190:b339/64 Scope:Link
-        UP BROADCAST RUNNING MULTICAST MTU:1500 Metric:1
-        RX packets:6917 errors:0 dropped:229 overruns:0 frame:0
-        TX packets:2931 errors:0 dropped:1 overruns:0 carrier:0
-        collisions:0 txqueuelen:1000
-        RX bytes:10001000 (9.5 MiB) TX bytes:295067 (288.1 KiB)
-```
-
-
 ### Login via SSH and configure the device
 
 Login to the Raspberry PI via SSH using your Linux/MAC SSH client or PUTTY on Windows. If you don't have access to the router to lookup the IP address, use the Advanced IP Scanner application to find your Raspberry PI device http://www.advanced-ip-scanner.com.  
@@ -120,3 +83,41 @@ Install git.
 ```bash
 sudo apt-get install git
 ```
+
+### Connect to a WiFi network
+
+List the available WiFi networks
+```bash
+sudo iwlist wlan0 scan
+```
+Edit the WiFi configuration file
+```bash
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+```
+Set the SSID and WPA-PSK password
+
+```
+network={
+    ssid="YOUR_WIFI_NETWORK"
+    psk="WIFI_NETWORK_PASSWORD"
+}
+```
+
+```bash
+ifconfig wlan0
+```
+
+If you are connected the "inet addr" should be a 192.168.xxx.xxx IP address
+
+```
+wlan0   Link encap:Ethernet HWaddr 74:da:38:2b:1c:3d
+        inet addr:192.168.1.216 Bcast:192.168.1.255 Mask:255.255.255.0
+        inet6 addr: fe80::8727:5526:a190:b339/64 Scope:Link
+        UP BROADCAST RUNNING MULTICAST MTU:1500 Metric:1
+        RX packets:6917 errors:0 dropped:229 overruns:0 frame:0
+        TX packets:2931 errors:0 dropped:1 overruns:0 carrier:0
+        collisions:0 txqueuelen:1000
+        RX bytes:10001000 (9.5 MiB) TX bytes:295067 (288.1 KiB)
+```
+
+
