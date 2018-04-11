@@ -21,7 +21,7 @@ sudo raspi-config
 
 1. Enable SSH: select Interfacing Options. Navigate to and select SSH, and select "Yes".
 
-2. Enable serial port: select Interfacing Options. Navigate to Advanced and select Options/Serial. You will be prompted with the “Would you like a login shell to be accessible over serial?” question. Select "No". Then you will be prompted "Would you like the serial port hardware to be enabled?". Select "Yes". Select "Finish" and reboot the device.  
+2. Enable serial port: select "Interfacing Options". Navigate to "Advanced" and select "Options/Serial". You will be prompted with the “Would you like a login shell to be accessible over serial?” question. Select "No". Then you will be prompted "Would you like the serial port hardware to be enabled?". Select "Yes". Select "Finish" and reboot the device.  
 Refer to the "For latest Jessie version" section at https://hallard.me/enable-serial-port-on-raspberry-pi/
 
 Check the available serial ports and serial port aliases.
