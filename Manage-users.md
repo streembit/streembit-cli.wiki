@@ -29,8 +29,8 @@ Here is how you can obtain your public key:
  - choose "Account, network info"
  - copy "Public key" value
 
-`delete` command allows you to delete a user from database. notice from te short commands list above
+`delete` command allows you to delete a user from database. notice from the short commands list above
 that you need user's public key (or pkhash) in order to succeed with this command
 
 `update` command will prompt you through user account fields as well as the "add" command,
-and from the other hand as well "delete" command it requires user's public key (or pkhash) to be supplied
+and as well "delete" command it requires user's public key (or pkhash) to be supplied
