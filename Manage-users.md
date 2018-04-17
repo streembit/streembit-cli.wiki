@@ -22,8 +22,6 @@ First, open the `config.json` file and make sure cmdinput is set to true. if not
  - `delete` [public key] or [pkhash] valid public key or public key hash
  - `update` [public key] or [pkhash] valid public key or public key hash
 
- * Add User *
-
 `add` command will prompt you through a set of fields of which only "Public Key" is mandatory.
 Here is how you can obtain your public key:
  - start Streembit UI in browser or by NW (https://streembit.co by default)
